@@ -40,4 +40,6 @@ struct FSignalData
 		Icon = nullptr;
 		SignalType = ESignalType::EST_Radio;
 	}
+	
+
 };
